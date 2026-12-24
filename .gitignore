@@ -1,0 +1,18 @@
+# Android / Gradle
+android_kml_recorder/.gradle/
+android_kml_recorder/build/
+android_kml_recorder/app/build/
+android_kml_recorder/local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keystores & secrets (never commit release signing keys)
+*.jks
+*.keystore
+keystore.properties
+
+# Exported APK/AAB artifacts
+*.apk
+*.aab

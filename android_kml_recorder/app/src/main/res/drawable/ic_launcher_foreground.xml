@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Map pin -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M54,26C42.95,26 34,34.95 34,46c0,14.5 20,36 20,36s20,-21.5 20,-36c0,-11.05 -8.95,-20 -20,-20z" />
+    <!-- Inner crosshair dot -->
+    <path
+        android:fillColor="#0E1726"
+        android:pathData="M54,46m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M54,46m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+</vector>
