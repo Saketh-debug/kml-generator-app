@@ -105,7 +105,7 @@ class MainActivity : ComponentActivity() {
                     context.startActivity(intent)
                 }
 
-                val openLocationSettings = {
+                val openLocationSettings: () -> Unit = {
                     runCatching {
                         context.startActivity(Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS))
                     }
